@@ -15,7 +15,7 @@ Click an image to open it, then use the download button. To get everything at on
 
 - [Square logo](logos/logo-square.jpg)
 - [Square logo, animated GIF](logos/logo-square-animated.gif) (1 MB)
-- [Circle logo, 4096 x 4096](logos/logo-circle.png) (3 MB)
+- [Circle logo, 7465 x 7465](logos/logo-circle.png) (3 MB)
 
 ### [Banners](banners)
 
