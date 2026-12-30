@@ -1,7 +1,7 @@
 # cmc
-These are the official *assets of ChampionsMC, for easy sharing.
+This is the official GitHub CMC repository
 
-*Assets that are public
+Scroll down to see and read the "info" section.
 
 ## Media
 
