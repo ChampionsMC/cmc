@@ -53,6 +53,12 @@ Read [BRAND_USAGE](BRAND_USAGE) before using any of these.
 
 ## Info
 
-Champions
+This repository uses the CC0-1.0 license. This means people can:
+- Copy, modify, and/or redistribute (with no permission or credit needed) ChampionsMC's work.
+This is because ChampionsMC media is public. People are encouraged to make works like thumbnails, edits, and fam-made works.
+
+However, on top of the ChampionsMC trademark and copyright, we have added a BRAND USAGE section.
+- Following our ToS: People are not allowed to impersonate ChampionsMC, or brand their own servers with ChampionsMC material.
+- People are not allowed to claim ownership of ChampionsMC materials.
 
 #cmcbeofficial
