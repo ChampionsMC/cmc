@@ -53,17 +53,6 @@ Read [BRAND_USAGE](BRAND_USAGE) before using any of these.
 
 ## Info
 
-ChampionsMC socials:
-
-https://championsmc.carrd.co/
-
-Main comunication: Discord
-
-discord.gg/championsmc
-
-Note: Rule #18
-"Do not copy any ChampionsMC assets." - read brand_usage.
-
-Full CMC License (LLC, operating agreements, trademark & copyright) on 7/29/24; effective worldwide.
+Champions
 
 #cmcbeofficial
